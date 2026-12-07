@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang = "en">
+<head>
+	<meta charset = "UTF-8">
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta http-equiv = "X-UA-Compatible" content = "IE=Edge">
+	<meta name = "viewport" content = "width = device-width, initial-scale = 1.0">
+	<meta name = "description" content = "Taylor Eruysal: Game Designer, Artist, Web Creator">
+	<meta name = "author" content = "Taylor Eruysal">
+
+	<!-- favicon -->
+	<link rel="apple-touch-icon" sizes="180x180" href="/files/icons-logos/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="/files/icons-logos/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="/files/icons-logos/favicon-16x16.png">
+	<link rel="manifest" href="/files/icons-logos/site.webmanifest">
+
+	<!-- style and title -->
+	<link rel = "stylesheet" href = "/style.css">
+	<title> Python Calculator </title>
+</head>
+
+<body>
+	<div id="INJECT-HEADER-HERE"> <!-- Inject the header here via Javascript. --> </div>
+
+	<main>
+		<div class = "card">
+			<h2>Python Calculator</h2>
+
+			<img src = "/files/projects/python-calculator.jpg" alt = "A calculator, made in Python.">
+
+			<p> This is a small DIY digital calculator, written in Python and using tkinter. It has a number of features: </p>
+			
+			<ul>
+				<li>Addition, subtraction, multiplication, division</li>
+				<li>PEMDAS parenthesis, exponents, square roots</li>
+				<li>Decimals, "previous answer" calculations, and percentages</li>
+			</ul>
+			
+			<p> The decor is inspired by the original Unisonic 790R, and features full keyboard and mouse support. A fun little thing to make. <a href="/files/projects/python_calculator.py" download>Download it here.</a></p>
+
+			<a href = "/projects" style = "color: Black; text-align: center;"> <h3> <u> Back to Projects </u> </h3> </a>
+		</div>
+	</main>
+	
+	<footer>
+		<p> &copy; Taylor Eruysal <script type = "text/javascript"> document.write((new Date()).getFullYear()); </script> </p>
+	</footer>
+</body>
+
+<script>
+	fetch('/header.html')
+		.then(response => response.text())
+		.then(data => {
+			document.getElementById('INJECT-HEADER-HERE').innerHTML = data;
+		});
+</script>
+
+<noscript> Please enable JavaScript to access the full functionality of this website! </noscript>
+
+</html>
