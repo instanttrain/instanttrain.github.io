@@ -14,9 +14,9 @@
 	<link rel="icon" type="image/png" href="/media/favicon.png" />
 	<link rel="apple-touch-icon" href="/media/apple-touch-icon.png" />
 	<!-- Connects your existing web app manifest -->
-	<link rel="manifest" href="site.webmanifest" />
+	<link rel="manifest" href="/site.webmanifest" />
 	<!-- Loads your stylesheet from the css folder -->
-	<link rel="stylesheet" href="css/styles.css" />
+	<link rel="stylesheet" href="/css/styles.css" />
 </head>
 <body>
 	<!-- Placeholder where js/main.js inserts header.html -->
@@ -26,7 +26,27 @@
 	<div class="page-main">
 		<!-- Main content area styled as a centered white card -->
 		<main class="card">
-			
+			<div class="projects-stack">
+				<a class="project-card" href="/projects/example-game.html">
+					<div class="project-card-media">
+						<img src="/media/project-example-game-cover.png" alt="Example Game cover art">
+					</div>
+					<div class="project-card-body">
+						<h2>Example Game</h2>
+						<p>Card game</p>
+					</div>
+				</a>
+
+				<a class="project-card" href="/projects/sketch-archive.html">
+					<div class="project-card-media">
+						<img src="/media/project-sketch-archive-preview.png" alt="Sketch Archive visual preview">
+					</div>
+					<div class="project-card-body">
+						<h2>Sketch Archive</h2>
+						<p>Illustration series</p>
+					</div>
+				</a>
+			</div>
 		</main>
 	</div>
 
@@ -40,6 +60,6 @@
 	</footer>
 
 	<!-- Loads shared components such as header.html -->
-	<script src="js/main.js" defer></script>
+	<script src="/js/main.js" defer></script>
 </body>
 </html>

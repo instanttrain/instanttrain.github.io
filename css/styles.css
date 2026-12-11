@@ -311,6 +311,65 @@ code {
 	background-color: rgba(0, 0, 0, 0.9);
 }
 
+/* Vertically stacked project link rectangles */
+.projects-stack {
+	display: grid;
+	gap: 1rem;
+	margin-top: 1.5rem;
+}
+
+.project-card {
+	display: grid;
+	grid-template-columns: 30% minmax(0, 1fr);
+	background-color: var(--surface-white);
+	color: var(--text-black);
+	text-decoration: none;
+	border: 0.0625rem solid #d9e2ec;
+	border-radius: 0;
+	overflow: hidden;
+}
+
+.project-card:hover,
+.project-card:focus-visible {
+	border-color: #708090;
+}
+
+.project-card:hover .project-card-body h2,
+.project-card:focus-visible .project-card-body h2 {
+	text-decoration: underline;
+}
+
+.project-card-media {
+	overflow: hidden;
+}
+
+.project-card-media img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	margin: 0; /* Override general .card img spacing inside the 30% media column */
+}
+
+.project-card-body {
+	background-color: var(--surface-white);
+	padding: 1.25rem 1.5rem;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+
+.project-card-body h2 {
+	margin-top: 0;
+	margin-bottom: 0.35rem;
+	font-size: 1.35rem;
+}
+
+.project-card-body p {
+	margin: 0;
+	color: #2f3a44;
+}
+
 /* Shared footer */
 .site-footer {
 	min-height: 5.4rem;
@@ -341,6 +400,10 @@ code {
 
 	.gallery-grid {
 		gap: 1rem;
+	}
+
+	.project-card-body h2 {
+		font-size: 1.45rem;
 	}
 
 	.card .post-meta {
