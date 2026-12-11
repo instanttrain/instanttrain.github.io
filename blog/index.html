@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<!-- Tells the browser this document uses modern HTML5 -->
+<html lang="en">
+<head>
+	<!-- Supports standard characters, emojis, and accents -->
+	<meta charset="UTF-8" />
+	<!-- Scales the layout properly on phones and smaller screens -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Blog Archive</title>
+	<meta name="description" content="Articles written by Taylor Eruysal." />
+	<!-- Hints to the browser to use the slate background before CSS finishes loading -->
+	<meta name="theme-color" content="#708090" />
+	<!-- Browser tab and mobile touch icons -->
+	<link rel="icon" type="image/png" href="/media/favicon.png" />
+	<link rel="apple-touch-icon" href="/media/apple-touch-icon.png" />
+	<!-- Connects your existing web app manifest -->
+	<link rel="manifest" href="/site.webmanifest" />
+	<!-- Loads your stylesheet from the css folder -->
+	<link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+	<!-- Placeholder where js/main.js inserts header.html -->
+	<div id="site-header-container"></div>
+
+	<!-- Wraps the card so outer padding stays around the card while the footer goes full-width -->
+	<div class="page-main">
+		<!-- Main content area styled as a centered white card -->
+		<main class="card">
+			<h1>Blog</h1>
+			<p class="lead">Devlogs, technical notes, and thoughts on game development.</p>
+
+			<!-- Post preview list -->
+			<section class="post-list" aria-label="Blog posts">
+				<article class="post-preview">
+					<p class="post-meta">
+						<time datetime="2026-11-30">November 30, 2026</time>
+					</p>
+					<h2><a href="/blog/an-extremely-brief-visit-back-to-grand-theft-auto-iii.html">An Extremely Brief Visit Back to Grand Theft Auto III</a></h2>
+					<p>
+						Just passing through.
+					</p>
+				</article>
+
+				<article class="post-preview">
+					<p class="post-meta">
+						<time datetime="2026-9-30">September 30, 2026</time>
+					</p>
+					<h2><a href="/blog/bic-cristal-xtra-smooth-review.html">Review: Bic Cristal Xtra Smooth</a></h2>
+					<p>
+						A review of an underappreciated engineering marvel, and an exploration of timeless design.
+					</p>
+				</article>
+
+				<article class="post-preview">
+					<p class="post-meta">
+						<time datetime="2025-7-21">July 21, 2025</time>
+					</p>
+					<h2><a href="/blog/mario-powerup-analysis.html">Living vs. Surviving: An Analysis of the Super Mario Powerup System</a></h2>
+					<p>
+						Powerups: how do they change gameplay? When are we expected to have them? How often should we distribute them?
+					</p>
+				</article>
+
+				<article class="post-preview">
+					<p class="post-meta">
+						<time datetime="2024-11-14">November 14, 2024</time>
+					</p>
+					<h2><a href="/blog/brothership-sailing-analysis.html">Mechanical Analysis: Sailing (Mario & Luigi: Brothership)</a></h2>
+					<p>
+						An exploration of the sailing mechanics in the 2024 Nintendo Switch title Mario & Luigi: Brothership by Acquire.
+					</p>
+				</article>
+			</section>
+		</main>
+	</div>
+
+	<!-- Full-width shared page footer with dark slate background and white text -->
+	<footer class="site-footer">
+		<p>&copy; Taylor Eruysal <span id="current-year"></span></p>
+		<script>
+			// Insert the current year cleanly without document.write
+			document.getElementById("current-year").textContent = new Date().getFullYear();
+		</script>
+	</footer>
+
+	<!-- Loads shared components such as header.html -->
+	<script src="/js/main.js" defer></script>
+</body>
+</html>

@@ -1,77 +1,116 @@
 <!DOCTYPE html>
-<html lang = "en">
+<!-- Tells the browser this document uses modern HTML5 -->
+<html lang="en">
 <head>
-	<meta charset = "UTF-8">
-	<meta name="apple-mobile-web-app-capable" content="yes">
-	<meta http-equiv = "X-UA-Compatible" content = "IE=Edge">
-	<meta name = "viewport" content = "width = device-width, initial-scale = 1.0">
-	<meta name = "description" content = "Taylor Eruysal: Game Designer, Artist, Web Creator">
-	<meta name = "author" content = "Taylor Eruysal">
-
-	<!-- favicon -->
-	<link rel="apple-touch-icon" sizes="180x180" href="/files/icons-logos/apple-touch-icon.png">
-	<link rel="icon" type="image/png" sizes="32x32" href="/files/icons-logos/favicon-32x32.png">
-	<link rel="icon" type="image/png" sizes="16x16" href="/files/icons-logos/favicon-16x16.png">
-	<link rel="manifest" href="/files/icons-logos/site.webmanifest">
-
-	<!-- style and title -->
-	<link rel = "stylesheet" href = "/style.css">
-	<title> An Extremely Brief Visit Back to Grand Theft Auto III </title>
+	<!-- Supports standard characters, emojis, and accents -->
+	<meta charset="UTF-8" />
+	<!-- Scales the layout properly on phones and smaller screens -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>An Extremely Brief Visit Back to Grand Theft Auto III</title>
+	<meta name="description" content="Just passing through." />
+	<!-- Hints to the browser to use the slate background before CSS finishes loading -->
+	<meta name="theme-color" content="#708090" />
+	<!-- Browser tab and mobile touch icons -->
+	<link rel="icon" type="image/png" href="/media/favicon.png" />
+	<link rel="apple-touch-icon" href="/media/apple-touch-icon.png" />
+	<!-- Connects your existing web app manifest -->
+	<link rel="manifest" href="/site.webmanifest" />
+	<!-- Loads your stylesheet from the css folder -->
+	<link rel="stylesheet" href="/css/styles.css" />
 </head>
-
 <body>
-	<div id="INJECT-HEADER-HERE"> <!-- Inject the header here via Javascript. --> </div>
+	<!-- Placeholder where js/main.js inserts header.html -->
+	<div id="site-header-container"></div>
 
-	<main>
-		<div class = "card">
-			<h1> An Extremely Brief Visit Back to Grand Theft Auto III </h1>
-				<p style = "text-indent: 1em" > <small> November 30, 2026 </small> </p>
+	<!-- Wraps the card so outer padding stays around the card while the footer goes full-width -->
+	<div class="page-main">
+		<!-- Main content area styled as a centered white card -->
+		<main class="card">
+			<article class="post-article">
+				<header class="post-header">
+					<p class="post-meta">
+						<time datetime="2026-11-30">November 30, 2026</time>
+					</p>
+					<h1>An Extremely Brief Visit Back to Grand Theft Auto III</h1>
+				</header>
 
-				<img src = "/files/blog/4-1.jpg" alt = "A screenshot of the borough of Portland from Grand Theft Auto III." >
+				<div class="post-body">
+					<img src="/media/blog/gta3-1.jpg" alt="A picture of a night street in GTA, with a blue sedan driving past a dirty building." />
+					
+					<p>
+						With the whole world playing <i>Grand Theft Auto VI</i>, I wanted to join in the fun and try to observe a bit of the game design that's got everyone transfixed, but without paying $80 (and sheesh, $1,000 for a PS5 on top of that). So I tried the first 3D entry in the series for the sake of it- not the Definitive Edition, but the original, whatever-was-on-Steam-cheaply-ten-years-ago version.
+					</p>
 
-				<p> With the whole world playing <i>Grand Theft Auto VI</i>, I wanted to join in the fun and try to observe a bit of the game design that's got everyone transfixed, but without paying $80 (and sheesh, $1,000 for a PS5 on top of that). So I tried the first 3D entry in the series for the sake of it- not the Definitive Edition, but the original, whatever-was-on-Steam-cheaply-ten-years-ago version. </p>
+					<h2>A View of the World From Portland Boulevard</h2>
 
-				<hr> <!-- Horizontal line. -->
+					<p>
+						As someone who's spent a good deal of time in New York City, <i>GTA III</i>'s Liberty City still carries a kernel of truth within it, even if the mimicry is aged. The opening borough of Portland is a gray-green expanse of 90-degree turns and loud horns. It's Queens and Brooklyn without the warmth, even if the actual real place isn't quite filled with leering cartoon characters. 
+					</p>
 
-				<p> As someone who's spent a good deal of time in New York City, <i>GTA III</i>'s Liberty City still carries a kernel of truth within it, even if the mimicry is aged. The opening borough of Portland is a gray-green expanse of 90-degree turns and loud horns. It's Queens and Brooklyn without the warmth, even if the actual real place isn't quite filled with leering cartoon characters. </p>
+					<p>
+						It's interesting to be reminded that <i>GTA</i> wasn't always going for perfect realism, but a sort of stylistic realism: a local sort of believability with dashes of its own vibe. The environment evokes the correct smog and gloom, but the pedestrians and cutscene actors have wild gesticulations via performance capture and puppet-like stylized faces. Still, the nice details emerge, even as the PS2-era framework is being visibly strained to its limits - the controller rumbles as the train passes overhead. Newspapers occasionally tumble around in the wind.
+					</p>
 
-				<p> It's interesting to be reminded that <i>GTA</i> wasn't always going for perfect realism, but a sort of stylistic realism: a local sort of believability with dashes of its own vibe. The environment evokes the correct smog and gloom, but the pedestrians and cutscene actors have wild gesticulations via performance capture and puppet-like stylized faces. Still, the nice details emerge, even as the PS2-era framework is being visibly strained to its limits - the controller rumbles as the train passes overhead. Newspapers occasionally tumble around in the wind. </p>
+					<h2>Growing Pains</h2>
 
-				<p> The systems naturally emerge as the samey missions roll on: Portland divided into sections of gang turf, encouraging the player to be observant. Missions sometimes end with no cars around, encouraging the player to procure their own transportation. The big magic trick, of course, is the "city in all directions with no load times," and the game does an admirable job of focusing in on that, even as the interiority of the experience comes across as pretty threadbare in 2026. Which, for what it's worth, is a good thing. It means that at least some part of a series has labored to keep pushing. </p>
+					<p>
+						The systems naturally emerge as the samey missions roll on: Portland divided into sections of gang turf, encouraging the player to be observant. Missions sometimes end with no cars around, encouraging the player to procure their own transportation. The big magic trick, of course, is the "city in all directions with no load times," and the game does an admirable job of focusing in on that, even as the interiority of the experience comes across as pretty threadbare in 2026.
+					</p>
 
-				<p> And what surprisingly stiff play it is: a silent protagonist. No logbook, noticably flimsy vehicles, no "retry mission" option, no accessible mission detail reminders. The aiming system is rather kludgey. Generic markers on the minimap with colored shapes (and for that matter, no full-size map at all, as far as I can tell). That's not to say it can't still work some magic on me. There's a serious charm to see a scraggle of polygons with a gray, fibrous texture painted over it to represent a scrap heap in a car yard, and one look at my portfolio will tell you I am not banging the drum for more photorealism in my games. </p>
+					<p>
+						And sheesh, what surprisingly stiff play it is: a silent protagonist. No logbook, noticeably flimsy vehicles, no "retry mission" option, no accessible mission detail reminders. The aiming system is rather kludgey. Generic markers on the minimap with colored shapes (and for that matter, no full-size map at all, as far as I can tell).
+					</p>
+					
+					<p>
+						That's not to say it can't still work some magic on me. There's a serious charm in seeing a scraggle of polygons with a gray, fibrous texture painted over it to represent a scrap heap in a car yard, and one look at my portfolio will tell you I am not banging the drum for more photorealism in my games. I do recognize the game's historic impact and its place in gaming culture. I just feel as though it mostly hangs its hat on systems that have been pulled off to greater effect in other titles. It certainly was a landmark, but other games have surpassed it since, and that's a good thing.
+					</p>
 
-				<hr> <!-- Horizontal line. -->
+					<h2>In Praise of a Good Thing</h2>
 
-				<img src = "/files/blog/4-2.jpg" alt = "A street in GTA 3's Portland." >
+					<img src="/media/blog/gta3-2.jpg" alt="A picture of a night drive in GTA - a white car against a purple sky." />
 
-				<p> Let me praise the game design for a moment. I specifically delighted in driving over hillsides and grassy expanses to cut across roads. Yes, it's not a flashy crime or anything shocking, but it always gets a smile out of me. No: it's the most fun I had in this play session. It's the way the game sets up the roads with so few curves and sharp, angular vectors. You always feel like you have to drive to the end of a road to make the turn to drive all the way back. Whenever there's a grassy patch or hill, you can create a moment of convenience for yourself where you're not squeezing in-between other cars on the road. It makes for a moment of chaos due to the way the environment and traffic systems are set up, and I have to praise that the opportunity presents itself just often enough ingame that it feels good, regardless of the mundanity. </p>
+					<p>
+						Let me praise the game design for a moment. One of the best things in the game is driving over hillsides and grassy expanses to cut across roads. 
+					</p>
 
-				<p> You have to feel like you're getting away with something in a game like this. </p>
+					<p>
+						No, really. Think about it. You're always staring at the minimap where everything is oriented in even, 90-degree angles. Portland roads are straight and narrow. The traffic systems make the NPC cars generally law-abiding. No one off-roads on purpose. If you're obeying the rules of the road in the game, you're constantly driving to the end of the road to turn and drive all the way back in the opposite-facing lane.
+					</p>
 
-				<hr> <!-- Horizontal line. -->
+					<p>
+						Whenever there's a grassy patch or hill, you can create a moment of convenience for yourself where you're not squeezing in-between other cars on the road. It's like a <a href = "https://en.wikipedia.org/wiki/Desire_path">desire path</a>. And there's even a fun micro-moment where you have to try to squeeze back into the flow of traffic without colliding with anything upon reentry. It puts the player in contrast with the NPCs - <i>here</i> I can do this thing. Here I have agency where others do not. I have to praise that the opportunity presents itself just often enough ingame that it feels good, regardless of the mundanity.
+					</p>
 
-				<p> Anyway, it's dark. I can't see much in front of me at night, and I don't seem to have a button to adjust car lights. Most of the missions are just driving to places. It's hard to avoid smacking into things as I drive, and it's hard to tell how much of that is the original game, the flaws of this port, or the hardware I'm playing it on. I tried to download a "Retry Mission" mod to save me some downtime, but my computer flagged it as a virus. So I uninstalled the game. I know there's a lot more in there, but... the rest is just the same, isn't it? </p>
+					<p>
+						You have to feel like you're getting away with something in a game like this.
+					</p>
 
-				<img src = "/files/blog/4-3.jpg" alt = "An alley in GTA 3's Portland." >
+					<h2>Conclusion</h2>
 
-			<a href = "/blog" style = "color: Black; text-align: center;"> <h3> <u> Back to Blog </u> </h3> </a>
-		</div>
-	</main>
-	
-	<footer>
-		<p> &copy; Taylor Eruysal <script type = "text/javascript"> document.write((new Date()).getFullYear()); </script> </p>
+					<p>
+						It's dark. I can't see much in front of me at night, and I don't seem to have a button to adjust car headlights. Most of the missions are just driving to places. It's hard to avoid smacking into things as I drive, and it's hard to tell how much of that is the original game, the flaws of this port, or the hardware I'm playing it on. I tried to download a "Retry Mission" mod to save me some downtime, but my computer flagged it as a virus. So I uninstalled the game. I know there's a lot more in there, but... the rest is just the same, isn't it?
+					</p>
+
+					<img src="/media/blog/gta3-3.jpg" alt="A screenshot of the protagonist of GTA III walking home after a long day in the city." />
+				</div>
+
+				<footer class="post-footer">
+					<a class="back-link" href="/blog/">&larr; Back to all posts</a>
+				</footer>
+			</article>
+		</main>
+	</div>
+
+	<!-- Full-width shared page footer with dark slate background and white text -->
+	<footer class="site-footer">
+		<p>&copy; Taylor Eruysal <span id="current-year"></span></p>
+		<script>
+			// Insert the current year cleanly without document.write
+			document.getElementById("current-year").textContent = new Date().getFullYear();
+		</script>
 	</footer>
+
+	<!-- Loads shared components such as header.html -->
+	<script src="/js/main.js" defer></script>
 </body>
-
-<script>
-	fetch('/header.html')
-		.then(response => response.text())
-		.then(data => {
-			document.getElementById('INJECT-HEADER-HERE').innerHTML = data;
-		});
-</script>
-
-<noscript> Please enable JavaScript to access the full functionality of this website! </noscript>
-
 </html>

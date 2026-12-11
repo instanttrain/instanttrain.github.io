@@ -1,17 +1,18 @@
-<header>
-	<input type = "checkbox" name = "" id = "headerbutton"/>
-	<div class = "logo" >
-		<a href = "/"> 
-			<img src = "/files/icons-logos/logo.png" alt = "Logo">
+<!-- Shared site header injected into each page via js/main.js -->
+<header class="site-header">
+	<div class="site-header-inner">
+		<!-- Left brand/logo link with image -->
+		<a class="site-logo" href="/" aria-label="Taylor Eruysal — Home">
+			<img src="/media/logo.png" alt="Taylor Eruysal" />
 		</a>
-		<label for = "headerbutton"></label>
-	</div>
 
-	<div class = "header-items">
-		<a href = "/about" class = "header-item"> About </a>
-		<a href = "/projects" class = "header-item"> Projects </a>
-		<a href = "/art" class = "header-item"> Art </a>
-		<a href = "/blog" class = "header-item"> Blog </a>
-		<a href = "/files/resume_eruysal.pdf" class = "header-item"> Resume </a>
+		<!-- Right navigation links -->
+		<nav class="site-nav" aria-label="Primary navigation">
+			<a href="/about">About</a>
+			<a href="/projects">Projects</a>
+			<a href="/art">Art</a>
+			<a href="/blog">Blog</a>
+			<a href="/media/resume_eruysal.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+		</nav>
 	</div>
 </header>

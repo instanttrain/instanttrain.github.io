@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<!-- Tells the browser this document uses modern HTML5 -->
+<html lang="en">
+<head>
+	<!-- Supports standard characters, emojis, and accents -->
+	<meta charset="UTF-8" />
+	<!-- Scales the layout properly on phones and smaller screens -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Projects</title>
+	<meta name="description" content="Projects of Taylor Eruysal - game developer and artist." />
+	<!-- Hints to the browser to use the slate background before CSS finishes loading -->
+	<meta name="theme-color" content="#708090" />
+	<!-- Browser tab and mobile touch icons -->
+	<link rel="icon" type="image/png" href="/media/favicon.png" />
+	<link rel="apple-touch-icon" href="/media/apple-touch-icon.png" />
+	<!-- Connects your existing web app manifest -->
+	<link rel="manifest" href="site.webmanifest" />
+	<!-- Loads your stylesheet from the css folder -->
+	<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+	<!-- Placeholder where js/main.js inserts header.html -->
+	<div id="site-header-container"></div>
+
+	<!-- Wraps the card so outer padding stays around the card while the footer goes full-width -->
+	<div class="page-main">
+		<!-- Main content area styled as a centered white card -->
+		<main class="card">
+			
+		</main>
+	</div>
+
+	<!-- Full-width shared page footer with dark slate background and white text -->
+	<footer class="site-footer">
+		<p>&copy; Taylor Eruysal <span id="current-year"></span></p>
+		<script>
+			// Insert the current year cleanly without document.write
+			document.getElementById("current-year").textContent = new Date().getFullYear();
+		</script>
+	</footer>
+
+	<!-- Loads shared components such as header.html -->
+	<script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,379 @@
+/* Load PT Sans and PT Serif directly from CSS; must stay at the top of the file */
+@import url("https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap");
+
+:root {
+	--card-max-width: 78ch;
+	--desktop-card-max-width: 105ch; /* Desktop card width (>= 64rem); paired with +3rem inner header padding */
+	--surface-white: #ffffff;
+	--text-black: #000000;
+	--elevation-shadow: 0.5rem 0.5rem 0.5rem rgba(0, 0, 0, 0.5);
+	--font-serif: "PT Serif", Georgia, "Times New Roman", serif;
+	--font-sans-serif: "PT Sans", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+	--footer-background: #2C3741;
+	--footer-text: #ffffff;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+/* Page shell and outer layout */
+body {
+	margin: 0;
+	min-height: 100dvh;
+	background-color: #708090;
+	display: grid;
+	grid-template-rows: auto 1fr auto;
+	font-family: var(--font-serif);
+	line-height: 1.65;
+}
+
+.page-main,
+.site-header,
+.site-footer {
+	min-width: 0; /* Prevent wide children from expanding grid tracks past 100% */
+}
+
+.page-main {
+	display: grid;
+	place-items: center;
+	padding: 1.5rem;
+}
+
+/* Shared header */
+.site-header {
+	background-color: var(--surface-white);
+	box-shadow: var(--elevation-shadow);
+	font-family: var(--font-sans-serif);
+}
+
+.site-header-inner {
+	width: 100%;
+	min-height: 5.4rem;
+	max-width: calc(var(--card-max-width) + 3rem);
+	margin: 0 auto;
+	padding: 1.62rem 1.5rem;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	flex-wrap: wrap;
+}
+
+.site-logo {
+	display: inline-flex;
+	align-items: center;
+	color: var(--text-black);
+	text-decoration: none;
+	flex-shrink: 0;
+}
+
+.site-logo img {
+	display: block;
+	height: 4.7rem;
+	width: auto;
+	margin-top: -1.27rem; /* Leaves 0.35rem vertical clearance inside 1.62rem header padding */
+	margin-bottom: -1.27rem;
+	object-fit: contain;
+}
+
+.site-nav {
+	display: flex;
+	align-items: center;
+	gap: 1.25rem;
+	flex-wrap: wrap;
+}
+
+.site-nav a {
+	color: var(--text-black);
+	text-decoration: none;
+	font-weight: bold;
+	font-size: 1.25rem;
+}
+
+.back-link {
+	font-family: var(--font-sans-serif);
+	font-weight: bold;
+	font-size: 1.05rem;
+	color: var(--text-black);
+	text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible,
+.post-preview h2 a:hover,
+.post-preview h2 a:focus-visible,
+.back-link:hover,
+.back-link:focus-visible {
+	text-decoration: underline;
+}
+
+/* Main card container and rules affecting content inside cards */
+.card {
+	width: 100%;
+	max-width: var(--card-max-width);
+	background-color: var(--surface-white);
+	color: var(--text-black);
+	border-radius: 0.75rem;
+	padding: 2rem;
+	box-shadow: var(--elevation-shadow);
+}
+
+.card p,
+.card li {
+	margin-top: 0;
+	margin-bottom: 1rem;
+	font-size: 1.125rem;
+}
+
+.card p:last-child,
+.card li:last-child {
+	margin-bottom: 0;
+}
+
+.card .lead {
+	font-size: 1.25rem;
+	color: #2f3a44;
+}
+
+.card .post-meta {
+	margin-top: 0;
+	margin-bottom: 0.35rem;
+	font-family: var(--font-sans-serif);
+	font-size: 0.95rem;
+	color: #52606d;
+}
+
+.card img,
+.card video {
+	display: block;
+	max-width: 100%;
+	height: auto;
+	margin: 1.5rem auto;
+	border-radius: 0;
+}
+
+/* Headings and inline code */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	margin-top: 0;
+	margin-bottom: 0.5rem;
+	font-family: var(--font-sans-serif);
+	line-height: 1.25;
+}
+
+h1 {
+	font-size: 2rem;
+}
+
+h2 {
+	margin-top: 1.5rem;
+	font-size: 1.45rem;
+}
+
+h3 {
+	margin-top: 1.25rem;
+	font-size: 1.15rem;
+}
+
+code {
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	font-size: 0.9em;
+}
+
+/* Blog index and post elements */
+.post-list {
+	margin-top: 2rem;
+	border-top: 1px solid #d9e2ec;
+}
+
+.post-preview {
+	padding-top: 1.5rem;
+	padding-bottom: 1.5rem;
+	border-bottom: 1px solid #d9e2ec;
+}
+
+.post-preview h2 {
+	margin-top: 0;
+	margin-bottom: 0.5rem;
+}
+
+.post-preview h2 a {
+	color: var(--text-black);
+	text-decoration: none;
+}
+
+.post-header {
+	padding-bottom: 1.25rem;
+	margin-bottom: 1.5rem;
+	border-bottom: 1px solid #d9e2ec;
+}
+
+.post-header .lead {
+	margin-bottom: 0;
+}
+
+.post-body blockquote {
+	margin: 1.5rem 0;
+	padding: 0.25rem 0 0.25rem 1.25rem;
+	border-left: 0.25rem solid #708090;
+	color: #2f3a44;
+	font-style: italic;
+}
+
+.post-body pre {
+	margin: 1.5rem 0;
+	padding: 1rem 1.25rem;
+	overflow-x: auto;
+	background-color: #f4f6f8;
+	border: 1px solid #d9e2ec;
+	border-radius: 0.5rem;
+	line-height: 1.5;
+}
+
+.post-footer {
+	margin-top: 2rem;
+	padding-top: 1.25rem;
+	border-top: 1px solid #d9e2ec;
+}
+
+/* Art gallery grid and lightbox */
+.gallery-grid {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 0.75rem;
+	margin: 1.5rem 0;
+}
+
+.gallery-item {
+	padding: 0;
+	border: none;
+	cursor: pointer;
+	aspect-ratio: 1 / 1;
+	overflow: hidden;
+	border-radius: 0;
+	display: block;
+}
+
+.gallery-item img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	margin: 0; /* Keep square tiles flush inside the button */
+}
+
+.gallery-lightbox {
+	border: none;
+	background: transparent;
+	padding: 1.5rem;
+	max-width: 90vw;
+	max-height: 90dvh;
+	margin: auto;
+	overflow: visible;
+}
+
+.gallery-lightbox::backdrop {
+	background-color: rgba(0, 0, 0, 0.75);
+}
+
+.gallery-lightbox-img {
+	display: block;
+	max-width: 85vw;
+	max-height: 82dvh;
+	border-radius: 0;
+	margin: 0 auto;
+}
+
+.gallery-close {
+	position: fixed;
+	top: 1rem;
+	right: 1.25rem;
+	width: 2.75rem;
+	height: 2.75rem;
+	border: none;
+	border-radius: 0.25rem;
+	background-color: rgba(0, 0, 0, 0.65);
+	color: var(--surface-white);
+	font-family: var(--font-sans-serif);
+	font-size: 1.75rem;
+	line-height: 1;
+	cursor: pointer;
+}
+
+.gallery-close:hover,
+.gallery-close:focus-visible {
+	background-color: rgba(0, 0, 0, 0.9);
+}
+
+/* Shared footer */
+.site-footer {
+	min-height: 5.4rem;
+	background-color: var(--footer-background);
+	color: var(--footer-text);
+	padding: 1.62rem 1.5rem;
+	display: grid;
+	place-items: center;
+	text-align: center;
+	font-family: var(--font-serif);
+	line-height: 1.65;
+}
+
+.site-footer p {
+	margin: 0;
+	font-size: 1.125rem;
+}
+
+/* Keep desktop card and header inner alignment at 105ch, with slightly larger desktop type */
+@media (min-width: 64rem) {
+	.site-header-inner {
+		max-width: calc(var(--desktop-card-max-width) + 3rem);
+	}
+
+	.page-main > .card {
+		max-width: var(--desktop-card-max-width);
+	}
+
+	.gallery-grid {
+		gap: 1rem;
+	}
+
+	.card .post-meta {
+		font-size: 1rem;
+	}
+
+	.site-nav a {
+		font-size: 1.3rem;
+	}
+
+	.back-link {
+		font-size: 1.1rem;
+	}
+
+	h1 {
+		font-size: 2.125rem;
+	}
+
+	h2 {
+		font-size: 1.5rem;
+	}
+
+	h3 {
+		font-size: 1.2rem;
+	}
+
+	.card p,
+	.card li,
+	.site-footer p {
+		font-size: 1.1875rem;
+	}
+
+	.card .lead {
+		font-size: 1.3125rem;
+	}
+}

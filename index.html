@@ -1,101 +1,54 @@
 <!DOCTYPE html>
-<html lang = "en">
+<!-- Tells the browser this document uses modern HTML5 -->
+<html lang="en">
 <head>
-	<meta charset = "UTF-8">
-	<meta name="apple-mobile-web-app-capable" content="yes">
-	<meta http-equiv = "X-UA-Compatible" content = "IE=Edge">
-	<meta name = "viewport" content = "width = device-width, initial-scale = 1.0">
-	<meta name = "description" content = "Taylor Eruysal: Game Designer, Artist, Web Creator">
-	<meta name = "author" content = "Taylor Eruysal">
-
-	<!-- favicon -->
-	<link rel="apple-touch-icon" sizes="180x180" href="/files/icons-logos/apple-touch-icon.png">
-	<link rel="icon" type="image/png" sizes="32x32" href="/files/icons-logos/favicon-32x32.png">
-	<link rel="icon" type="image/png" sizes="16x16" href="/files/icons-logos/favicon-16x16.png">
-	<link rel="manifest" href="/files/icons-logos/site.webmanifest">
-
-	<!-- style and title -->
-	<link rel = "stylesheet" href = "/style.css">
-	<title> Welcome! </title>
+	<!-- Supports standard characters, emojis, and accents -->
+	<meta charset="UTF-8" />
+	<!-- Scales the layout properly on phones and smaller screens -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Taylor Eruysal</title>
+	<meta name="description" content="Personal website of Taylor Eruysal - game developer and artist." />
+	<!-- Hints to the browser to use the slate background before CSS finishes loading -->
+	<meta name="theme-color" content="#708090" />
+	<!-- Browser tab and mobile touch icons -->
+	<link rel="icon" type="image/png" href="/media/favicon.png" />
+	<link rel="apple-touch-icon" href="/media/apple-touch-icon.png" />
+	<!-- Connects your existing web app manifest -->
+	<link rel="manifest" href="site.webmanifest" />
+	<!-- Loads your stylesheet from the css folder -->
+	<link rel="stylesheet" href="css/styles.css" />
 </head>
-
-<style>
-	/* stack all slides on top of one another */
-	.slide {
-		position: absolute;
-		opacity: 0;
-		transition: opacity 0.8s ease-in-out;
-	}
-
-	/* make the active slide visible and on top of the pile */
-	.slide.active {
-		opacity: 1;
-		z-index: 2;
-	}
-</style>
-
 <body>
-	<div id="INJECT-HEADER-HERE"> <!-- Inject the header here via Javascript. --> </div>
+	<!-- Placeholder where js/main.js inserts header.html -->
+	<div id="site-header-container"></div>
 
-	<main>
-		<div class = "card">
-			<h2> Welcome! </h2>
+	<!-- Wraps the card so outer padding stays around the card while the footer goes full-width -->
+	<div class="page-main">
+		<!-- Main content area styled as a centered white card -->
+		<main class="card">
+			<!-- Main heading uses sans-serif (--font-sans-serif) -->
+			<h1>Welcome!</h1>
 
-			<!-- force the parent container to act as an inline size measurement -->
-			<div style = "container-type: inline-size;">
-				<!-- use Container Query Width units to automatically scale 3:1 dimensions based on viewing size -->
-				<!-- anchor this <div> so its children's "absolute position" layering doesn't stretch beyond its boundaries -->
-				<div style = "height: 33cqi; position: relative;">
-					<div class = "slide active">
-						<img style = "object-fit: cover;" src = "/files/banner/banner1.jpg">
-					</div>
+			<img src="/media/art/banner.jpg" alt="A 3D stylized render of a mountain range by Taylor Eruysal." />
 
-					<div class = "slide">
-						<img style = "object-fit: cover;" src = "/files/banner/banner2.jpg">
-					</div>
-
-					<div class = "slide">
-						<img style = "object-fit: cover;" src = "/files/banner/banner3.jpg">
-					</div>
-				</div>
-			</div>
-
-			<p> I'm a game designer, artist, and web creator. Here you can browse my portfolio, along with a blog and some other links to my work. </p>
-
-			<p> Feel free to read more <a href = "/about">about me</a>, look over my <a href = "/projects">work</a> and <a href = "/files/resume_eruysal.pdf"> resume</a>, or <a href = "/about#contact">reach out</a> if you'd like to get in contact. </p>
+			<p>  I'm a game designer, artist, and web creator. Here you can browse my portfolio, along with a blog and some other links to my work. Feel free to read more <a href="/about.html">about me</a>, look over my work and <a href="/media/resume_eruysal.pdf" target="_blank" rel="noopener noreferrer">resume</a>, or <a href = "/about.html#contact">reach out</a> if you'd like to get in contact. </p>
 
 			<p> Thank you for visiting! </p>
-		</div>
-	</main>
-	
-	<footer>
-		<p> &copy; Taylor Eruysal <script type = "text/javascript"> document.write((new Date()).getFullYear()); </script> </p>
+
+			<p style = "color: gray;"><i>(This site is best viewed on desktop.)</i></p>
+		</main>
+	</div>
+
+	<!-- Full-width shared page footer with dark slate background and white text -->
+	<footer class="site-footer">
+		<p>&copy; Taylor Eruysal <span id="current-year"></span></p>
+		<script>
+			// Insert the current year cleanly without document.write
+			document.getElementById("current-year").textContent = new Date().getFullYear();
+		</script>
 	</footer>
+
+	<!-- Loads shared components such as header.html -->
+	<script src="js/main.js" defer></script>
 </body>
-
-<script>
-	fetch('/header.html')
-		.then(response => response.text())
-		.then(data => {
-			document.getElementById('INJECT-HEADER-HERE').innerHTML = data;
-		});
-
-	let currentSlideIndex = 0;
-	const slides = document.querySelectorAll(".slide");
-
-	function showSlide(index) { // loop correctly
-		if (index >= slides.length) { currentSlideIndex = 0; }
-		else if (index < 0) { currentSlideIndex = slides.length - 1; }
-		else { currentSlideIndex = index; }
-
-		// only grant "active" to the current slide
-		slides.forEach(slide => slide.classList.remove('active'));
-		slides[currentSlideIndex].classList.add('active');
-	}
-
-	setInterval(() => { showSlide(currentSlideIndex + 1); }, 2500); //Auto-play slideshow every X seconds
-</script>
-
-<noscript> Please enable JavaScript to access the full functionality of this website! </noscript>
-
 </html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<!-- Tells the browser this document uses modern HTML5 -->
+<html lang="en">
+<head>
+	<!-- Supports standard characters, emojis, and accents -->
+	<meta charset="UTF-8" />
+	<!-- Scales the layout properly on phones and smaller screens -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>TITLE</title>
+	<meta name="description" content="DESCRIPTION" />
+	<!-- Hints to the browser to use the slate background before CSS finishes loading -->
+	<meta name="theme-color" content="#708090" />
+	<!-- Browser tab and mobile touch icons -->
+	<link rel="icon" type="image/png" href="/media/favicon.png" />
+	<link rel="apple-touch-icon" href="/media/apple-touch-icon.png" />
+	<!-- Connects your existing web app manifest -->
+	<link rel="manifest" href="/site.webmanifest" />
+	<!-- Loads your stylesheet from the css folder -->
+	<link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+	<!-- Placeholder where js/main.js inserts header.html -->
+	<div id="site-header-container"></div>
+
+	<!-- Wraps the card so outer padding stays around the card while the footer goes full-width -->
+	<div class="page-main">
+		<!-- Main content area styled as a centered white card -->
+		<main class="card">
+			<article class="post-article">
+				<header class="post-header">
+					<p class="post-meta">
+						<time datetime="2000-1-1">January 1, 2000</time>
+					</p>
+					<h1>TITLE</h1>
+				</header>
+
+				<div class="post-body">
+					<img src="/media/brothership-1.jpg" alt="A picture of Mario and Luigi, running across Shipshape Island." />
+					
+					<p>
+						I was pleased to see the <i>Mario & Luigi</i> series make the jump to non-handheld consoles with its newest title, <i>Brothership</i>. While I enjoyed some aspects of the game (charming music, gorgeous battle animations, and a skilled transfer of the traditional art style into 3D), I found myself becoming frustrated with one of its main mechanics: the act of sailing the ocean to discover new locations and collect items that boost the player's abilities. 
+					</p>
+
+					<blockquote>
+						<p>
+							"Since the base is an island, it drifts along the ocean rather than being steered at will. So, it didn't feel quite right for it to be a real ship. I think that once it became an island shaped like a ship, its appeal really grew."
+						</p>
+						<cite>- <a href = "https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-15-mario-and-luigi-brothership-part-2/">Akira Otani </a></cite>
+					</blockquote>
+
+					<h2>Developer Intent</h2>
+
+					<p>Given:</p>
+
+					<ol>
+						<li>The ocean map is always visible onscreen while the player moves in the overworld. </li>
+						<li>Sailing is (mostly) performed in real-time and continues even if the player has physically left Shipshape. </li>
+					</ol>
+
+					<h2>Conclusion</h2>
+
+					<h3> <span style = "color: LimeGreen";>✔</span> Make mundanity exciting </h3>
+
+				</div>
+
+				<footer class="post-footer">
+					<a class="back-link" href="/blog/">&larr; Back to all posts</a>
+				</footer>
+			</article>
+		</main>
+	</div>
+
+	<!-- Full-width shared page footer with dark slate background and white text -->
+	<footer class="site-footer">
+		<p>&copy; Taylor Eruysal <span id="current-year"></span></p>
+		<script>
+			// Insert the current year cleanly without document.write
+			document.getElementById("current-year").textContent = new Date().getFullYear();
+		</script>
+	</footer>
+
+	<!-- Loads shared components such as header.html -->
+	<script src="/js/main.js" defer></script>
+</body>
+</html>

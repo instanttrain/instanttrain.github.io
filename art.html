@@ -1,118 +1,145 @@
 <!DOCTYPE html>
-<html lang = "en">
+<!-- Tells the browser this document uses modern HTML5 -->
+<html lang="en">
 <head>
-	<meta charset = "UTF-8">
-	<meta name="apple-mobile-web-app-capable" content="yes">
-	<meta http-equiv = "X-UA-Compatible" content = "IE=Edge">
-	<meta name = "viewport" content = "width = device-width, initial-scale = 1.0">
-	<meta name = "description" content = "Taylor Eruysal: Game Designer, Artist, Web Creator">
-	<meta name = "author" content = "Taylor Eruysal">
-
-	<!-- favicon -->
-	<link rel="apple-touch-icon" sizes="180x180" href="/files/icons-logos/apple-touch-icon.png">
-	<link rel="icon" type="image/png" sizes="32x32" href="/files/icons-logos/favicon-32x32.png">
-	<link rel="icon" type="image/png" sizes="16x16" href="/files/icons-logos/favicon-16x16.png">
-	<link rel="manifest" href="/files/icons-logos/site.webmanifest">
-
-	<!-- style and title -->
-	<link rel = "stylesheet" href = "/style.css">
-	<title> Art </title>
+	<!-- Supports standard characters, emojis, and accents -->
+	<meta charset="UTF-8" />
+	<!-- Scales the layout properly on phones and smaller screens -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Art</title>
+	<meta name="description" content="Art gallery of Taylor Eruysal - game developer and artist." />
+	<!-- Hints to the browser to use the slate background before CSS finishes loading -->
+	<meta name="theme-color" content="#708090" />
+	<!-- Browser tab and mobile touch icons -->
+	<link rel="icon" type="image/png" href="/media/favicon.png" />
+	<link rel="apple-touch-icon" href="/media/apple-touch-icon.png" />
+	<!-- Connects your existing web app manifest -->
+	<link rel="manifest" href="site.webmanifest" />
+	<!-- Loads your stylesheet from the css folder -->
+	<link rel="stylesheet" href="css/styles.css" />
 </head>
-
 <body>
-	<div id="INJECT-HEADER-HERE"> <!-- Inject the header here via Javascript. --> </div>
+	<!-- Placeholder where js/main.js inserts header.html -->
+	<div id="site-header-container"></div>
 
-	<main>
-		<div class = "card">
-			<p style = "text-align: center;"> (Click the images to enlarge.) </p>
-
-			<h2 style = "line-height:1;">3D Art</h2>
-
-			<div class = "liquid-gallery">
-				<img src = "/files/art/mountains.jpg" alt = "Mountains">
-				<img src = "/files/art/factory.jpg" alt = "Factory">
-				<img src = "/files/art/spaceship-eight.jpg" alt = "Spaceship Eight">
-				<img src = "/files/art/bedroom.jpg" alt = "Bedroom">
-				<img src = "/files/art/harbor.jpg" alt = "Harbor Assets">
-				<img src = "/files/art/kintsu.jpg" alt = "Kintsukuroi">
-				<img src = "/files/art/hallway.jpg" alt = "Hallway">
-				<img src = "/files/art/turret.jpg" alt = "Turret">
+	<!-- Wraps the card so outer padding stays around the card while the footer goes full-width -->
+	<div class="page-main">
+		<!-- Main content area styled as a centered white card -->
+		<main class="card">
+			<h1>1. 3D Art</h1>
+			<div class="gallery-grid" role="list">
+				<button class="gallery-item" type="button" data-full="/media/art/mountains.jpg" data-alt="A 3D stylized render of a mountain range.">
+					<img src="/media/art/mountains.jpg"
+					alt="A 3D stylized render of a mountain range.">
+				</button>
+				<button class="gallery-item" type="button" data-full="/media/art/factory.jpg" data-alt="A 3D stylized render of an orange-painted factory interior.">
+					<img src="/media/art/factory.jpg"
+					alt="A 3D stylized render of an orange-painted factory interior.">
+				</button>
+				<button class="gallery-item" type="button" data-full="/media/art/spaceship-eight.jpg" data-alt="A retro-inspired 3D render of a red spaceship.">
+					<img src="/media/art/spaceship-eight.jpg"
+					alt="A retro-inspired 3D render of a red spaceship.">
+				</button>
+				<button class="gallery-item" type="button" data-full="/media/art/bedroom.jpg" data-alt="An artistic 3D render of a bedroom at night.">
+					<img src="/media/art/bedroom.jpg"
+					alt="An artistic 3D render of a bedroom at night.">
+				</button>
+				<button class="gallery-item" type="button" data-full="/media/art/harbor.jpg" data-alt="A collection of 3D assets for a coastal harbor scene.">
+					<img src="/media/art/harbor.jpg"
+					alt="A collection of 3D assets for a coastal harbor scene.">
+				</button>
+				<button class="gallery-item" type="button" data-full="/media/art/kintsu.jpg" data-alt="An artistic 3D render of kintsukorei.">
+					<img src="/media/art/kintsu.jpg"
+					alt="An artistic 3D render of kintsukorei.">
+				</button>
+				<button class="gallery-item" type="button" data-full="/media/art/hallway.jpg" data-alt="An anime-style 3D render of a school hallway.">
+					<img src="/media/art/hallway.jpg"
+					alt="An anime-style 3D render of a school hallway.">
+				</button>
+				<button class="gallery-item" type="button" data-full="/media/art/turret.jpg" data-alt="A 3D render of a sci-fi gun turret.">
+					<img src="/media/art/turret.jpg"
+					alt="A 3D render of a sci-fi gun turret.">
+				</button>
+			</div>
+			<h1>2. 2D Art</h1>
+			<div class="gallery-grid" role="list">
+				<button class="gallery-item" type="button" data-full="/media/art/blacksmith.jpg" data-alt="An illustration of a contemplative blacksmith.">
+					<img src="/media/art/blacksmith.jpg"
+					alt="An illustration of a contemplative blacksmith.">
+				</button>
+				<button class="gallery-item" type="button" data-full="/media/art/spacearmor.jpg" data-alt="An illustration of a woman wearing full-body sci-fi armor.">
+					<img src="/media/art/spacearmor.jpg"
+					alt="An illustration of a woman wearing full-body sci-fi armor.">
+				</button>
+				<button class="gallery-item" type="button" data-full="/media/art/flute.jpg" data-alt="An illustration of a woman playing a flute in the wind.">
+					<img src="/media/art/flute.jpg"
+					alt="An illustration of a woman playing a flute in the wind.">
+				</button>
+				<button class="gallery-item" type="button" data-full="/media/art/birds.jpg" data-alt="An illustration of two birds sitting on a tree branch.">
+					<img src="/media/art/birds.jpg"
+					alt="An illustration of two birds sitting on a tree branch.">
+				</button>
+				<button class="gallery-item" type="button" data-full="/media/art/horse.jpg" data-alt="An illustration of a jockey riding a horse in the night.">
+					<img src="/media/art/horse.jpg"
+					alt="An illustration of a jockey riding a horse in the night">
+				</button>
+			</div>
+			<h1>3. Fan Art</h1>
+			<div class="gallery-grid" role="list">
+				<button class="gallery-item" type="button" data-full="/media/art/mina.jpg" data-alt="A pixel-art drawing of Mina the Hollower.">
+					<img src="/media/art/mina.jpg"
+					alt="A pixel-art drawing of Mina the Hollower.">
+				</button>
+				<button class="gallery-item" type="button" data-full="/media/art/mario-redraw.jpg" data-alt="A redraw of a Yoichi Kotabe Mario magazine illustration.">
+					<img src="/media/art/mario-redraw.jpg"
+					alt="A redraw of a Yoichi Kotabe Mario magazine illustration.">
+				</button>
+			</div>
+			<h1>4. Photography</h1>
+			<div class="gallery-grid" role="list">
+				<button class="gallery-item" type="button" data-full="/media/art/photo-brooklyn.jpg" data-alt="A photograph of the Brooklyn Bridge in Brooklyn, NY.">
+					<img src="/media/art/photo-brooklyn.jpg"
+					alt="A photograph of the Brooklyn Bridge in Brooklyn, NY.">
+				</button>
+				<button class="gallery-item" type="button" data-full="/media/art/photo-colosseum.jpg" data-alt="A photograph of the Colosseum in Rome, Italy.">
+					<img src="/media/art/photo-colosseum.jpg"
+					alt="A photograph of the Colosseum in Rome, Italy.">
+				</button>
+				<button class="gallery-item" type="button" data-full="/media/art/photo-eiffel.jpg" data-alt="A photograph of the Eiffel Tower in Paris, France.">
+					<img src="/media/art/photo-eiffel.jpg"
+					alt="A photograph of the Eiffel Tower in Paris, France.">
+				</button>
+				<button class="gallery-item" type="button" data-full="/media/art/photo-azabu-juban.jpg" data-alt="A photograph of a street sign in Azabu-Juban in Minato Ward, Tokyo.">
+					<img src="/media/art/photo-azabu-juban.jpg"
+					alt="A photograph of a street sign in Azabu-Juban in Minato Ward, Tokyo.">
+				</button>
+				<button class="gallery-item" type="button" data-full="/media/art/photo-smackdown.jpg" data-alt="A photograph of a Friday Night Smackdown taping in Albany, NY.">
+					<img src="/media/art/photo-smackdown.jpg"
+					alt="A photograph of a Friday Night Smackdown taping in Albany, NY.">
+				</button>
+				<button class="gallery-item" type="button" data-full="/media/art/photo-sakuras.jpg" data-alt="A photograph of the sakura blossoms in Shinjuku Gyoen National Garden in Tokyo, Japan.">
+					<img src="/media/art/photo-sakuras.jpg"
+					alt="A photograph of the sakura blossoms in Shinjuku Gyoen National Garden in Tokyo, Japan.">
+				</button>
 			</div>
 
-			<div style = "clear: both;"></div>
-			<h2>2D Art</h2>
+			<dialog class="gallery-lightbox" aria-label="Full image preview">
+				<button class="gallery-close" type="button" aria-label="Close preview">&times;</button>
+				<img class="gallery-lightbox-img" src="" alt="">
+			</dialog>
+		</main>
+	</div>
 
-			<div class = "liquid-gallery">
-				<img src = "/files/art/blacksmith.jpg" alt = "Blacksmith">
-				<img src = "/files/art/spacearmor.jpg" alt = "Space Armor">
-				<img src = "/files/art/flute.jpg" alt = "flute">
-				<img src = "/files/art/birds.jpg" alt = "Birds">
-				<img src = "/files/art/hallway.jpg" alt = "Hallway">
-				<img src = "/files/art/horse.jpg" alt = "Horse">
-			</div>
-
-			<div style = "clear: both;"></div>
-			<h2>Fan Art</h2>
-
-			<div class = "liquid-gallery">
-				<img src = "/files/art/mina.jpg" alt = "Mina the Hollower (fanart)">
-				<img src = "/files/art/mario-redraw.jpg" alt = "Mario (Redraw)">
-			</div>
-			
-			<div style = "clear: both;"></div>
-			<h2>Photography</h2>
-
-			<div class = "liquid-gallery">
-				<img src = "/files/art/photo_brooklyn.jpg" alt = "Brooklyn, NY">
-				<img src = "/files/art/photo_colosseum.jpg" alt = "Rome, Italy">
-				<img src = "/files/art/photo_eiffel.jpg" alt = "Paris, France"">
-				<img src = "/files/art/photo_japan.jpg" alt = "Tokyo, Japan">
-				<img src = "/files/art/photo_smackdown.jpg" alt = "Albany, NY">
-				<img src = "/files/art/photo_sakuras.jpg" alt = "Tokyo, Japan">
-				
-			</div>
-
-			<!-- Lightbox Overlay -->
-			<div id="lightbox" class="lightbox">
-				<img id="lightbox-img" src="" alt="Enlarged view">
-			</div>
-
-			<br> <!-- Line break. -->
-		</div>
-	</main>
-	
-	<footer>
-		<p> &copy; Taylor Eruysal <script type = "text/javascript"> document.write((new Date()).getFullYear()); </script> </p>
+	<!-- Full-width shared page footer with dark slate background and white text -->
+	<footer class="site-footer">
+		<p>&copy; Taylor Eruysal <span id="current-year"></span></p>
+		<script>
+			// Insert the current year cleanly without document.write
+			document.getElementById("current-year").textContent = new Date().getFullYear();
+		</script>
 	</footer>
+
+	<!-- Loads shared components such as header.html -->
+	<script src="js/main.js" defer></script>
 </body>
-
-<script>
-	fetch('/header.html')
-		.then(response => response.text())
-		.then(data => {
-			document.getElementById('INJECT-HEADER-HERE').innerHTML = data;
-		});
-	
-	const galleryImages = document.querySelectorAll('.liquid-gallery img');
-	const lightbox = document.getElementById('lightbox');
-	const lightboxImg = document.getElementById('lightbox-img');
-
-	// Open lightbox when an image is clicked
-	galleryImages.forEach(img => {
-		img.addEventListener('click', () => {
-			lightbox.style.display = 'flex';
-			lightboxImg.src = img.src;
-		});
-	});
-
-	// Close lightbox when clicking anywhere outside the image
-	lightbox.addEventListener('click', (e) => {
-		if (e.target !== lightboxImg) {
-			lightbox.style.display = 'none';
-		}
-	});
-</script>
-
-<noscript> Please enable JavaScript to access the full functionality of this website! </noscript>
-
 </html>

@@ -1,104 +1,153 @@
 <!DOCTYPE html>
-<html lang = "en">
+<!-- Tells the browser this document uses modern HTML5 -->
+<html lang="en">
 <head>
-	<meta charset = "UTF-8">
-	<meta name="apple-mobile-web-app-capable" content="yes">
-	<meta http-equiv = "X-UA-Compatible" content = "IE=Edge">
-	<meta name = "viewport" content = "width = device-width, initial-scale = 1.0">
-	<meta name = "description" content = "Taylor Eruysal: Game Designer, Artist, Web Creator">
-	<meta name = "author" content = "Taylor Eruysal">
-
-	<!-- favicon -->
-	<link rel="apple-touch-icon" sizes="180x180" href="/files/icons-logos/apple-touch-icon.png">
-	<link rel="icon" type="image/png" sizes="32x32" href="/files/icons-logos/favicon-32x32.png">
-	<link rel="icon" type="image/png" sizes="16x16" href="/files/icons-logos/favicon-16x16.png">
-	<link rel="manifest" href="/files/icons-logos/site.webmanifest">
-
-	<!-- style and title -->
-	<link rel = "stylesheet" href = "/style.css">
-	<title> Review: Bic Cristal Xtra Smooth </title>
+	<!-- Supports standard characters, emojis, and accents -->
+	<meta charset="UTF-8" />
+	<!-- Scales the layout properly on phones and smaller screens -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Review: Bic Cristal Xtra Smooth</title>
+	<meta name="description" content="A review of an underappreciated engineering marvel, and an exploration of timeless design."/>
+	<!-- Hints to the browser to use the slate background before CSS finishes loading -->
+	<meta name="theme-color" content="#708090" />
+	<!-- Browser tab and mobile touch icons -->
+	<link rel="icon" type="image/png" href="/media/favicon.png" />
+	<link rel="apple-touch-icon" href="/media/apple-touch-icon.png" />
+	<!-- Connects your existing web app manifest -->
+	<link rel="manifest" href="/site.webmanifest" />
+	<!-- Loads your stylesheet from the css folder -->
+	<link rel="stylesheet" href="/css/styles.css" />
 </head>
-
 <body>
-	<div id="INJECT-HEADER-HERE"> <!-- Inject the header here via Javascript. --> </div>
+	<!-- Placeholder where js/main.js inserts header.html -->
+	<div id="site-header-container"></div>
 
-	<main>
-		<div class = "card">
-			<h1> Review: Bic Cristal Xtra Smooth </h1>
-				<p style = "text-indent: 1em" > <small> September 30, 2026 </small> </p>
+	<!-- Wraps the card so outer padding stays around the card while the footer goes full-width -->
+	<div class="page-main">
+		<!-- Main content area styled as a centered white card -->
+		<main class="card">
+			<article class="post-article">
+				<header class="post-header">
+					<p class="post-meta">
+						<time datetime="2026-9-30">September 30, 2026</time>
+					</p>
+					<h1>Review: Bic Cristal Xtra Smooth</h1>
+				</header>
 
-				<img src = "/files/blog/3-1.jpg" alt = "A photograph of the Bic Cristal Xtra Smooth pen." >
+				<div class="post-body">
+					<img src="/media/blog/cristal-1.jpg" alt="A picture of a Bic Cristal Xtra Smooth." />
+					
+					<p>
+						I was a little baffled when I started seeing posts in writing and pen communities about the <i>Bic Cristal</i> - specifically, the "Xtra Smooth" and "Xtra Bold" variants. I used Cristals here and there growing up, but I switched to heavier, darker pens as I got older. I favored the <i>Uniball 207 Signo Micro</i> in high school for its sharp, pointed feel, and the <i>Pilot G2</i> in college for its generous ink flow.
+					</p>
 
-				<p> I was a little baffled when I started seeing posts in writing and pen communities about the <i>Bic Cristal</i> - specifically, the "Xtra Smooth" and "Xtra Bold" variants. I used Cristals here and there growing up, but I switched to heavier, darker pens as I got older. I favored the <i>Uniball 207 Signo Micro</i> in high school for its sharp, pointed feel, and the <i>Pilot G2</i> in college for its generous ink flow. </p>
+					<p>
+						I remembered the Cristal as light and dull compared to more "serious" pens. What was all the fuss?
+					</p>
 
-				<p> I remembered the Cristal as light and dull compared to more "serious" pens. What was all the fuss? </p>
-				<hr> <!-- Horizontal line. -->
+					<h2>In Appreciation of Good Design</h2>
 
-			<h2> In Appreciation of Good Design </h2>
-				<p> In the effort to sit down and do this review proper, I tried to sit down and take the Cristal seriously - to set aside any sort of "dollar store" notions and really study the product. In doing so, I realized the Cristal is the sort of modern miracle I tend to take for granted. The fact that a pen can be manufactered this cheap and still maintain its quality standard probably <i>does</i> have a hand in raising global literacy rates, as I've heard people claim. It's light, easy to distribute, universal, and affordable. Pretty close to a slam dunk as it gets for a good product, as far as I can tell. </p>
+					<p>What sorts of things must a pen do? Here's a few starters:</p>
 
-				<img src = "/files/blog/3-2.jpg" alt = "A diagram of a Bic Cristal pen." >
-				<p style = "text-indent: 1em" > <small> (source: <a href = "https://corporate.bic.com/en-us/bic-cristal-anniversary-75">corporate.bic.com) </a> </small> </p>
+					<ol>
+						<li>It should write reliably in any climate of the world. It should also be dependable enough to deliver in emergency or extreme situations - a flood, for example.</li>
+						<li>It should accommodate the full range of human hands that wield it. Left or right handed writers, those that use soft or hard pressure, those that hold a pen at an angle, etc.</li>
+						<li>Ideally, it should be able to create a variety of strokes. Light or dark lines, even to the degree that it could create art, swooping curves for cursive, etc.</li>
+						<li>It should be durable enough to fall off of desks, rattle around in backpacks, and be borrowed, loaned, sold, and shipped to all sorts of places.</li>
+						<li>The ink should dry well and stay liquid while stored inside the pen without drying out.</li>
+						<li>It should be priced in a competitively affordable manner.</li>
+					</ol>
 
-				<p> I admit that this is a strange comparison, but the way the translucent barrel provides an easy way to view the pen's ink reminds me of the health meter on Isaac's spine in <i>Dead Space</i>. It's the sort of information conveyance that's thoughtful about where the user can quickly look without disrupting the experience. </p>
+					<p>
+						In the effort to sit down and do this review proper, I tried to sit down and take the Cristal seriously - to set aside any sort of "dollar store" notions and really study the product. In doing so, I realized the Cristal is the sort of modern miracle I tend to take for granted. The fact that a pen can be manufactured this cheap and still maintain its quality standard probably does have a hand in raising global literacy rates, as I've heard people claim. It's light, easy to distribute, universal, and affordable. Pretty close to a slam dunk as it gets for a good product, as far as I can tell.
+					</p>
 
-				<p> The barrel is six-sided to mimic the hand-feel of a pencil, there's enough ink that you usually lose these things before you empty them, the list goes on and on. Smart choices all around. </p>
+					<img src="/media/blog/cristal-2.jpg" alt="A diagram of a Cristal, showing off its features." />
 
-				<hr> <!-- Horizontal line. -->
+					<p>
+						Per <a href = "https://corporate.bic.com/en-us/bic-cristal-anniversary-75">Bic's corporate site</a>, the Cristal is a combination of a number of subtle but powerful design decisions. The design hasn't changed much over the course of its product lifetime, and even pen enthusiasts admit the Cristal's capabilities. The six-sided barrel mimicking the hand-feel of a pencil, the hole in the cap to prevent choking hazards, the list goes on and on. Smart choices all around. 
+					</p>
 
-			<h2> Just How Xtra? </h2>
+					<p>
+						I admit that this is a strange comparison, but the way the translucent barrel provides an easy way to view the pen's ink reminds me of the health meter on Isaac's spine in <i>Dead Space</i>. It's the sort of information conveyance that's thoughtful about where the user can quickly look without disrupting the experience.
+					</p>
 
-				<img src = "/files/blog/3-3.jpg" alt = "A box of Bic Cristal Xtra Smooth pens." >
-				
-				<p> I got a box of 10 pens for $1.57, so about 16 cents per pen. The pens inside had dust and fingerprints on them, but a lot of stores repurpose returns as new inventory nowadays. C'est la vie. </p>
+					<h2>Just How Xtra?</h2>
 
-				<img src = "/files/blog/3-4.jpg" alt = "A Bic Cristal Xtra Smooth, compared to an standard Bic Cristal." >
+					<img src="/media/blog/cristal-3.jpg" alt="A box of Bic Cristal Xtra Smooth pens." />
 
-				<p> Compared to a standard Cristal (on the bottom), the Xtra Smooth (top) seems to be exactly the same, except for the "35% smoother ink" the box claims. Analysis time! </p>
+					<p>
+						I got a box of 10 pens for $1.57, so about 16 cents per pen. The pens inside had dust and fingerprints on them, but a lot of stores repurpose returns as new inventory nowadays. C'est la vie.
+					</p>
 
-				<img src = "/files/blog/3-5.jpg" alt = "A writing test." >
+					<img src="/media/blog/cristal-4.jpg" alt="A comparison of the Bic Cristal Xtra Smooth and an original Cristal." />
 
-			<h4> - Flow </h4>
-				<p> The act of writing with the Xtra Smooth is... pretty marvelously smooth, yeah. The pen often takes a "startup" stroke to get the ink rolling, but once it does, it has a very reliable flow to it. The test passage above was written without any skips or bubbles in the lettering. </p>
+					<p>
+						Compared to a standard Cristal (on the bottom), the Xtra Smooth (top) seems to be exactly the same visually. Can we detect the purported "35% smoother ink" as advertised on the box? Analysis time! 
+					</p>
 
-			<h4> - Line Thickness / Pressure </h4>
+					<img src="/media/blog/cristal-5.jpg" alt="A sample of test writing with the Cristal Xtra Smooth." />
 
-				<p> The pen doesn't require much activation pressure (which is good, no marks being pressed into the paper), but as a result, the lines end up a bit light and thin. Purposefully rolling the pen to get a bad angle was solid as well; the pen writes at a tilt from 0° - 45° reliably. Dots, dashes, and shading all work just fine (it's a surprisingly good shading pen? Might try some manga-style halftones with this thing later.) </p>
+					<h3>Ink</h3>
 
-			<h4> - Ink </h4>
+					<p>
+						Neither the box nor the pens specify the nib thickness, but I'm pretty sure these are Medium pens, specifically. The ink isn't as deep-black as Sharpie or Pilot inks, tending to land on more of a chestnut-black. Very readable.
+					</p>
 
-				<p> Neither the box nor the pens specify the nib thickness, but I'm pretty sure these are Medium pens, specifically. The ink isn't as deep-black as Sharpie or Pilot inks, tending to land on more of a chestnut-black. Very readable. </p>
+					<h3>Line Thickness/Pressure</h3>
 
-			<h4> - Emotion </h4>
+					<p>
+						The pen doesn't require much activation pressure (which is good, no marks being pressed into the paper), but as a result, the lines end up a bit light and thin. Purposefully rolling the pen to get a bad angle was solid as well; the pen writes at a tilt from 0° - 45° reliably. Dots, dashes, and shading all work just fine (it's a surprisingly good shading pen? Might try some manga-style halftones with this thing later.)
+					</p>
 
-				<p> Unfortunately, this is where the Xtra Smooth falls flat. The act of using the pen is a bit dull - pleasant enough and a reliable machine, but not a very passionate experience. The act of controlling a fountain pen, by comparison, has more interest: adding or relieving pressure to control the flow of ink, practicing and getting just the right scripting curve on the <i>swoop</i> of a P, or whatever. It's predictable, but a bit of a one-note experience (admittedly, it's trying to do that on purpose, and does it pretty marvelously). </p>
+					<h3>Flow</h3>
 
-				<hr> <!-- Horizontal line. -->
+					<p>
+						The act of writing with the Xtra Smooth is... pretty marvelously smooth, yeah, but with a caveat. The pen often takes a "startup" stroke to get the ink rolling, but once it does, it has a very reliable flow to it. The test passage above was written without any skips or bubbles in the lettering.
+					</p>
 
-			<h2> Conclusion </h2>
+					<h3>Emotion</h3>
 
-			<p> There's a good argument against pretty much any complaint you could have about a Cristal - it's not a particularly exciting item, but it's built for reliability, not thrills. It could have a bit more weight or heft in its materials to give it a more luxurious feeling, but plastic keeps it easy to hold at all ages or hand sizes, as well as cheap to manufacture. </p>
+					<p>
+						Unfortunately, this is where the Xtra Smooth falls flat. The act of using the pen is a bit dull - pleasant enough and a reliable machine, but not a very passionate experience. The act of controlling a fountain pen, by comparison, has more interest: adding or relieving pressure to control the flow of ink, practicing and getting just the right scripting curve on the swoop of a P, or whatever. It's predictable, but a bit of a one-note experience (admittedly, it's trying to do that on purpose, and does it pretty marvelously). 
+					</p>
 
-			<p> It's a darn good Bic. There's basically no reason to not have a few of these at your desk, and there's now a few at mine. I can't say it'll end up as my daily driver, but it serves as a great reminder of how sometimes a lack of a feature ceiling can sometimes mean a staggeringly high practicle floor. </p>
+					<h2>Conclusion</h2>
 
-				<a href = "/blog" style = "color: Black; text-align: center;"> <h3> <u> Back to Blog </u> </h3> </a>
+					<h3> <span style = "color: LimeGreen";>✔</span> Excellence is required to make good enough good enough (at scale) </h3>
 
-		</div>
-	</main>
-	
-	<footer>
-		<p> &copy; Taylor Eruysal <script type = "text/javascript"> document.write((new Date()).getFullYear()); </script> </p>
+					<p>
+						There's a good argument against pretty much any complaint you could have about a Cristal in the name of engineering compromise. It's not a particularly exciting pen, but it's built for reliability, not thrills. It could have a bit more weight or heft in its materials to give it a more luxurious feeling, but plastic keeps it easy to hold at all ages or hand sizes, as well as cheap to manufacture.
+					</p>
+
+					<h3> <span style = "color: LimeGreen";>✔</span> Genius design is timeless </h3>
+
+					<p> Nearly all designed items have to change with the times: television cables, toasters, road maps. The Cristal has a way of enduring, even as other pens come and go in its own ecosystem. </p>
+
+					<h3> <span style = "color: LimeGreen";>✔</span> Doing things right makes the good stuff invisible </h3>
+
+					<p>
+						It's a darn good Bic. There's basically no reason to not have a few of these at your desk, and there's now a few at mine. I can't say it'll end up as my daily driver, but it serves as a great reminder of how sometimes a lack of a feature ceiling can sometimes mean a staggeringly high floor.
+					</p>
+				</div>
+
+				<footer class="post-footer">
+					<a class="back-link" href="/blog/">&larr; Back to all posts</a>
+				</footer>
+			</article>
+		</main>
+	</div>
+
+	<!-- Full-width shared page footer with dark slate background and white text -->
+	<footer class="site-footer">
+		<p>&copy; Taylor Eruysal <span id="current-year"></span></p>
+		<script>
+			// Insert the current year cleanly without document.write
+			document.getElementById("current-year").textContent = new Date().getFullYear();
+		</script>
 	</footer>
+
+	<!-- Loads shared components such as header.html -->
+	<script src="/js/main.js" defer></script>
 </body>
-
-<script>
-	fetch('/header.html')
-		.then(response => response.text())
-		.then(data => {
-			document.getElementById('INJECT-HEADER-HERE').innerHTML = data;
-		});
-</script>
-
-<noscript> Please enable JavaScript to access the full functionality of this website! </noscript>
-
 </html>
