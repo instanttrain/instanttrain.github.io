@@ -6,6 +6,8 @@
 	--desktop-card-max-width: 105ch; /* Desktop card width (>= 64rem); paired with +3rem inner header padding */
 	--surface-white: #ffffff;
 	--text-black: #000000;
+	--muted-text: #2f3a44;
+	--border-subtle: #a6b0ba;
 	--elevation-shadow: 0.5rem 0.5rem 0.5rem rgba(0, 0, 0, 0.5);
 	--font-serif: "PT Serif", Georgia, "Times New Roman", serif;
 	--font-sans-serif: "PT Sans", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
@@ -122,20 +124,22 @@ body {
 }
 
 .card p,
-.card li {
+.card li,
+.site-footer p {
 	margin-top: 0;
 	margin-bottom: 1rem;
 	font-size: 1.125rem;
 }
 
 .card p:last-child,
-.card li:last-child {
+.card li:last-child,
+.site-footer p:last-child {
 	margin-bottom: 0;
 }
 
 .card .lead {
 	font-size: 1.25rem;
-	color: #2f3a44;
+	color: var(--muted-text);
 }
 
 .card .post-meta {
@@ -153,6 +157,22 @@ body {
 	height: auto;
 	margin: 1.5rem auto;
 	border-radius: 0;
+}
+
+.video-embed {
+	width: 100%;
+	aspect-ratio: 16 / 9;
+	margin: 1.5rem 0;
+	background-color: var(--text-black);
+	border-radius: 0;
+	overflow: hidden;
+}
+
+.video-embed iframe {
+	display: block;
+	width: 100%;
+	height: 100%;
+	border: 0;
 }
 
 /* Headings and inline code */
@@ -190,13 +210,13 @@ code {
 /* Blog index and post elements */
 .post-list {
 	margin-top: 2rem;
-	border-top: 1px solid #d9e2ec;
+	border-top: 0.0625rem solid var(--border-subtle);
 }
 
 .post-preview {
 	padding-top: 1.5rem;
 	padding-bottom: 1.5rem;
-	border-bottom: 1px solid #d9e2ec;
+	border-bottom: 0.0625rem solid var(--border-subtle);
 }
 
 .post-preview h2 {
@@ -212,7 +232,7 @@ code {
 .post-header {
 	padding-bottom: 1.25rem;
 	margin-bottom: 1.5rem;
-	border-bottom: 1px solid #d9e2ec;
+	border-bottom: 0.0625rem solid var(--border-subtle);
 }
 
 .post-header .lead {
@@ -223,7 +243,7 @@ code {
 	margin: 1.5rem 0;
 	padding: 0.25rem 0 0.25rem 1.25rem;
 	border-left: 0.25rem solid #708090;
-	color: #2f3a44;
+	color: var(--muted-text);
 	font-style: italic;
 }
 
@@ -232,7 +252,7 @@ code {
 	padding: 1rem 1.25rem;
 	overflow-x: auto;
 	background-color: #f4f6f8;
-	border: 1px solid #d9e2ec;
+	border: 0.0625rem solid var(--border-subtle);
 	border-radius: 0.5rem;
 	line-height: 1.5;
 }
@@ -240,7 +260,7 @@ code {
 .post-footer {
 	margin-top: 2rem;
 	padding-top: 1.25rem;
-	border-top: 1px solid #d9e2ec;
+	border-top: 0.0625rem solid var(--border-subtle);
 }
 
 /* Art gallery grid and lightbox */
@@ -324,7 +344,7 @@ code {
 	background-color: var(--surface-white);
 	color: var(--text-black);
 	text-decoration: none;
-	border: 0.0625rem solid #d9e2ec;
+	border: 0.0625rem solid var(--border-subtle);
 	border-radius: 0;
 	overflow: hidden;
 }
@@ -367,7 +387,7 @@ code {
 
 .project-card-body p {
 	margin: 0;
-	color: #2f3a44;
+	color: var(--muted-text);
 }
 
 /* Shared footer */
@@ -383,31 +403,10 @@ code {
 	line-height: 1.65;
 }
 
-.site-footer p {
-	margin: 0;
-	font-size: 1.125rem;
-}
-
 /* Keep desktop card and header inner alignment at 105ch, with slightly larger desktop type */
 @media (min-width: 64rem) {
 	.site-header-inner {
 		max-width: calc(var(--desktop-card-max-width) + 3rem);
-	}
-
-	.page-main > .card {
-		max-width: var(--desktop-card-max-width);
-	}
-
-	.gallery-grid {
-		gap: 1rem;
-	}
-
-	.project-card-body h2 {
-		font-size: 1.45rem;
-	}
-
-	.card .post-meta {
-		font-size: 1rem;
 	}
 
 	.site-nav a {
@@ -416,6 +415,26 @@ code {
 
 	.back-link {
 		font-size: 1.1rem;
+	}
+
+	.page-main > .card {
+		max-width: var(--desktop-card-max-width);
+	}
+
+	.card .lead {
+		font-size: 1.3125rem;
+	}
+
+	.card .post-meta {
+		font-size: 1rem;
+	}
+
+	.gallery-grid {
+		gap: 1rem;
+	}
+
+	.project-card-body h2 {
+		font-size: 1.45rem;
 	}
 
 	h1 {
@@ -434,9 +453,5 @@ code {
 	.card li,
 	.site-footer p {
 		font-size: 1.1875rem;
-	}
-
-	.card .lead {
-		font-size: 1.3125rem;
 	}
 }

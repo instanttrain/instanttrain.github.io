@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<!-- Tells the browser this document uses modern HTML5 -->
+<html lang="en">
+<head>
+	<!-- Supports standard characters, emojis, and accents -->
+	<meta charset="UTF-8" />
+	<!-- Scales the layout properly on phones and smaller screens -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Forest Village - Taylor Eruysal</title>
+	<meta name="description" content="A project description for my Unreal Engine 4 project, Forest Village." />
+	<!-- Hints to the browser to use the slate background before CSS finishes loading -->
+	<meta name="theme-color" content="#708090" />
+	<!-- Browser tab and mobile touch icons -->
+	<link rel="icon" type="image/png" href="/media/favicon.png" />
+	<link rel="apple-touch-icon" href="/media/apple-touch-icon.png" />
+	<!-- Connects your existing web app manifest -->
+	<link rel="manifest" href="/site.webmanifest" />
+	<!-- Loads your stylesheet from the css folder -->
+	<link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+	<!-- Placeholder where js/main.js inserts header.html -->
+	<div id="site-header-container"></div>
+
+	<!-- Wraps the card so outer padding stays around the card while the footer goes full-width -->
+	<div class="page-main">
+		<!-- Main content area styled as a centered white card -->
+		<main class="card">
+			<article class="post-article">
+				<header class="post-header">
+					<h1>Forest Village (Unreal Engine 4)</h1>
+
+					<img src="/media/projects/forest-village-header.jpg" alt="A screenshot of my Unreal Engine 4 project, Forest Village." />
+				</header>
+
+				<div class="post-body">
+					<h2>Role: Solo 3D Artist</h2>
+
+					<p>
+						<i>Forest Village</i> is an environmental showcase using handmade, stylized assets in <a href = "https://www.unrealengine.com/">Unreal Engine 4</a>. For this project, I served as:
+					</p>
+
+					<ol>
+						<li>modeled and textured all props,</li>
+						<li>assembled the scene and environment in-engine,</li>
+						<li>scripted the camera path / flythrough animation,</li>
+						<li>composited the final video.</li>
+					</ol>
+
+					<p>
+						Custom environments are always a pleasure to make. It scratches the same itch as a shoebox diorama for me - placing detail objects like blades of grass is part of the fun. I could never leave that sort of thing to an algorithm, because I enjoy doing it by hand. Scripting the camera was also its own challenge; reminiscent of coding rail-shooter behavior after a while.
+					</p>
+
+					<p>
+						Unreal offers a pretty substantial lighting package right out of the box. I was most impressed by its texture blending features. Very nice for getting the most out of the transitions from things like stone-to-grass. (Fun fact: I also composed the music in the video!)
+					</p>
+
+					<div class="video-embed">
+						<iframe
+							src="https://www.youtube.com/embed/5__VtBtL-UE"
+							title="Forest Village"
+							loading="lazy"
+							allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+							allowfullscreen
+						></iframe>
+					</div>
+				</div>
+
+				<footer class="post-footer">
+					<a class="back-link" href="/projects/">&larr; Back to all projects</a>
+				</footer>
+			</article>
+		</main>
+	</div>
+
+	<!-- Full-width shared page footer with dark slate background and white text -->
+	<footer class="site-footer">
+		<p>&copy; Taylor Eruysal <span id="current-year"></span></p>
+		<script>
+			// Insert the current year cleanly without document.write
+			document.getElementById("current-year").textContent = new Date().getFullYear();
+		</script>
+	</footer>
+
+	<!-- Loads shared components such as header.html -->
+	<script src="/js/main.js" defer></script>
+</body>
+</html>

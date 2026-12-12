@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<!-- Tells the browser this document uses modern HTML5 -->
+<html lang="en">
+<head>
+	<!-- Supports standard characters, emojis, and accents -->
+	<meta charset="UTF-8" />
+	<!-- Scales the layout properly on phones and smaller screens -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Game Music Covers - Taylor Eruysal</title>
+	<meta name="description" content="A project description for my game music covers." />
+	<!-- Hints to the browser to use the slate background before CSS finishes loading -->
+	<meta name="theme-color" content="#708090" />
+	<!-- Browser tab and mobile touch icons -->
+	<link rel="icon" type="image/png" href="/media/favicon.png" />
+	<link rel="apple-touch-icon" href="/media/apple-touch-icon.png" />
+	<!-- Connects your existing web app manifest -->
+	<link rel="manifest" href="/site.webmanifest" />
+	<!-- Loads your stylesheet from the css folder -->
+	<link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+	<!-- Placeholder where js/main.js inserts header.html -->
+	<div id="site-header-container"></div>
+
+	<!-- Wraps the card so outer padding stays around the card while the footer goes full-width -->
+	<div class="page-main">
+		<!-- Main content area styled as a centered white card -->
+		<main class="card">
+			<article class="post-article">
+				<header class="post-header">
+					<h1>Game Music Covers</h1>
+					
+					<img src="/media/projects/game-music-covers-header.jpg" alt="A screenshot Famitracker's interface." />
+				</header>
+
+				<div class="post-body">
+					<h2>Role: Musical Arranger</h2>
+
+					<p>
+						I've created over 100 covers of video game songs over the years as both a hobby and a skill. I started as a longterm user of <a href = "https://github.com/HertzDevil/0CC-FamiTracker/releases">Famitracker</a>, but eventually switched to <a href = "https://openmpt.org/">Open ModPlug Tracker</a> and eventually <a href = "https://www.image-line.com/">FL Studio</a>.
+					</p>
+
+					<p>
+						My <a href = "https://www.youtube.com/@InstantTrain">Youtube channel</a> currently has over <b>1,276,000 views</b> and <b>2,620 subscribers</b>.
+					</p>
+
+					<p>
+						I prefer to let the music speak for itself, but I'll briefly add that growing up with my uncle's NES and listening to a ton of chiptune definitely gave me a unique perspective on music from a young age - one where I enjoyed reverse-engineering songs to understand their creative choices, and picking apart sounds from an intersection of music and technology. It's been a constant source of joy in my life, no matter the program or medium.
+					</p>
+
+					<blockquote>
+						<p> <b>Chrono Trigger: Corridors of Time</b> (2A03 + FDS + MMC5 + VRC7 Famitracker) </p>
+						<audio
+							controls src="/media/projects/game-music-covers-corridors.mp3"
+							type = "audio/mpeg">
+						</audio>
+					</blockquote>
+
+					<blockquote>
+						<p> <b>Final Fantasy VII: J-E-N-O-V-A</b> (OpenModplugTracker) </p>
+						<audio
+							controls src="/media/projects/game-music-covers-jenova.mp3"
+							type = "audio/mpeg">
+						</audio>
+					</blockquote>
+
+					<blockquote>
+						<p> <b>Sonic the Hedgehog 3: Hydrocity Zone Act 1</b> (2A03 + FDS + MMC5 + VRC7 Famitracker) </p>
+						<audio
+							controls src="/media/projects/game-music-covers-hydrocity.mp3"
+							type = "audio/mpeg">
+						</audio>
+					</blockquote>
+
+					<p> Further examples of my covers: </p>
+
+					<div class="video-embed">
+						<iframe
+							src="https://www.youtube.com/embed/videoseries?si=9QE3d3jlEKQ4yo00&amp;list=PLQ7te7fkkKoL0Nv9YVgwhFPIbMWN6XWMo"
+							title="Music Covers"
+							loading="lazy"
+							allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+							allowfullscreen
+						></iframe>
+					</div>
+				</div>
+
+				<footer class="post-footer">
+					<a class="back-link" href="/projects/">&larr; Back to all projects</a>
+				</footer>
+			</article>
+		</main>
+	</div>
+
+	<!-- Full-width shared page footer with dark slate background and white text -->
+	<footer class="site-footer">
+		<p>&copy; Taylor Eruysal <span id="current-year"></span></p>
+		<script>
+			// Insert the current year cleanly without document.write
+			document.getElementById("current-year").textContent = new Date().getFullYear();
+		</script>
+	</footer>
+
+	<!-- Loads shared components such as header.html -->
+	<script src="/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<!-- Tells the browser this document uses modern HTML5 -->
+<html lang="en">
+<head>
+	<!-- Supports standard characters, emojis, and accents -->
+	<meta charset="UTF-8" />
+	<!-- Scales the layout properly on phones and smaller screens -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>RPI Visualizations - Taylor Eruysal</title>
+	<meta name="description" content="A project description for my work with Dr. Runye Zha." />
+	<!-- Hints to the browser to use the slate background before CSS finishes loading -->
+	<meta name="theme-color" content="#708090" />
+	<!-- Browser tab and mobile touch icons -->
+	<link rel="icon" type="image/png" href="/media/favicon.png" />
+	<link rel="apple-touch-icon" href="/media/apple-touch-icon.png" />
+	<!-- Connects your existing web app manifest -->
+	<link rel="manifest" href="/site.webmanifest" />
+	<!-- Loads your stylesheet from the css folder -->
+	<link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+	<!-- Placeholder where js/main.js inserts header.html -->
+	<div id="site-header-container"></div>
+
+	<!-- Wraps the card so outer padding stays around the card while the footer goes full-width -->
+	<div class="page-main">
+		<!-- Main content area styled as a centered white card -->
+		<main class="card">
+			<article class="post-article">
+				<header class="post-header">
+					<h1>RPI Visualizations</h1>
+					<div class="gallery-grid" role="list">
+						<button class="gallery-item" type="button" data-full="/media/projects/rpi-visualizations-1.jpg" data-alt="A 3D stylized render of a mountain range.">
+							<img src="/media/projects/rpi-visualizations-1.jpg"
+							alt="A 3D stylized render of cellular interactions, created for the RPI Department of Chemical and Biological Engineering.">
+						</button>
+						<button class="gallery-item" type="button" data-full="/media/projects/rpi-visualizations-2.jpg" data-alt="A 3D stylized render of a mountain range.">
+							<img src="/media/projects/rpi-visualizations-2.jpg"
+							alt="A 3D stylized render of cellular interactions, created for the RPI Department of Chemical and Biological Engineering.">
+						</button>
+					</div>
+
+					<dialog class="gallery-lightbox" aria-label="Full image preview">
+						<button class="gallery-close" type="button" aria-label="Close preview">&times;</button>
+						<img class="gallery-lightbox-img" src="" alt="">
+					</dialog>
+				</header>
+
+				<div class="post-body">
+					<h2>Role: Sole 3D Artist</h2>
+
+					<p>
+						I was hired in 2019 by <a href = "https://scholar.google.com/citations?user=RWOKBb8AAAAJ&hl=en">Dr. Runye Zha</a> to create 3D representations of cellular interactions to be used in presentations / business proposals for Rensselaer Polytechnic Institute's <a href = "https://cbe.rpi.edu/">Department of Chemical and Biological Engineering</a>.
+					</p>
+
+					<p>
+						Making renders that were both appealing yet informative was a fun challenge. I ended up putting a lot of thought into things like color choices to try to contextualize the abstract concept of it all. I'd love to tackle this kind of work again someday, now that I have more sophisticated render engines available.
+					</p>
+				</div>
+
+				<footer class="post-footer">
+					<a class="back-link" href="/projects/">&larr; Back to all projects</a>
+				</footer>
+			</article>
+		</main>
+	</div>
+
+	<!-- Full-width shared page footer with dark slate background and white text -->
+	<footer class="site-footer">
+		<p>&copy; Taylor Eruysal <span id="current-year"></span></p>
+		<script>
+			// Insert the current year cleanly without document.write
+			document.getElementById("current-year").textContent = new Date().getFullYear();
+		</script>
+	</footer>
+
+	<!-- Loads shared components such as header.html -->
+	<script src="/js/main.js" defer></script>
+</body>
+</html>

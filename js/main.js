@@ -7,19 +7,14 @@ async function loadSiteHeader() {
 		return;
 	}
 
-	// Step up one folder if the current page is inside /blog/
-	const isInBlogFolder = window.location.pathname.includes("/blog/");
-	const headerPath = isInBlogFolder ? "../header.html" : "header.html";
-
 	try {
-		const response = await fetch(headerPath);
+		const response = await fetch("/header.html");
 
 		if (!response.ok) {
-			throw new Error(`Could not load ${headerPath} (status ${response.status})`);
+			throw new Error(`Could not load /header.html (status ${response.status})`);
 		}
 
-		const headerMarkup = await response.text();
-		headerContainer.innerHTML = headerMarkup;
+		headerContainer.innerHTML = await response.text();
 	} catch (error) {
 		console.error("Error loading site header:", error);
 	}
@@ -36,16 +31,15 @@ function initGalleryLightbox() {
 	}
 
 	document.querySelectorAll(".gallery-item").forEach((item) => {
-		item.addEventListener("click", () => {
-			lightboxImg.src = item.dataset.full || "";
-			lightboxImg.alt = item.dataset.alt || "";
+		item.addEventListener("click", (event) => {
+			const clickedItem = event.currentTarget;
+			lightboxImg.src = clickedItem.dataset.full || "";
+			lightboxImg.alt = clickedItem.dataset.alt || "";
 			lightbox.showModal();
 		});
 	});
 
-	closeBtn.addEventListener("click", () => {
-		lightbox.close();
-	});
+	closeBtn.addEventListener("click", () => lightbox.close());
 
 	lightbox.addEventListener("click", (event) => {
 		if (event.target === lightbox) {
