@@ -41,7 +41,7 @@ body {
 .page-main {
 	display: grid;
 	place-items: center;
-	padding: 1.5rem;
+	padding: 0.5rem;
 }
 
 /* Shared header */
@@ -115,12 +115,14 @@ body {
 /* Main card container and rules affecting content inside cards */
 .card {
 	width: 100%;
+	min-width: 0;
 	max-width: var(--card-max-width);
 	background-color: var(--surface-white);
 	color: var(--text-black);
 	border-radius: 0.75rem;
-	padding: 2rem;
+	padding: 1.25rem;
 	box-shadow: var(--elevation-shadow);
+	overflow-wrap: break-word;
 }
 
 .card p,
@@ -372,8 +374,9 @@ code {
 }
 
 .project-card-body {
+	min-width: 0;
 	background-color: var(--surface-white);
-	padding: 1.25rem 1.5rem;
+	padding: 0.875rem 1rem;
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
@@ -401,6 +404,21 @@ code {
 	text-align: center;
 	font-family: var(--font-serif);
 	line-height: 1.65;
+}
+
+/* Restore wider mobile padding on tablet/desktop viewports */
+@media (min-width: 48rem) {
+	.page-main {
+		padding: 1.5rem;
+	}
+
+	.card {
+		padding: 2rem;
+	}
+
+	.project-card-body {
+		padding: 1.25rem 1.5rem;
+	}
 }
 
 /* Keep desktop card and header inner alignment at 105ch, with slightly larger desktop type */
